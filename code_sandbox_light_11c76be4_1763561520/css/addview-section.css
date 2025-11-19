@@ -1,0 +1,1367 @@
+/* ===================================
+   에드뷰(ADD VIEW) 섹션 전용 스타일
+   헬리오스(주) 투자 랜딩페이지
+   =================================== */
+
+/* ===================================
+   에드뷰 띠 배너
+   =================================== */
+.addview-organizer-banner {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 1rem 0;
+    position: relative;
+    overflow: hidden;
+    animation: gradientShift 15s ease infinite;
+}
+
+@keyframes gradientShift {
+    0%, 100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+}
+
+.addview-organizer-banner::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M 20 0 L 0 0 0 20" fill="none" stroke="white" stroke-opacity="0.1" stroke-width="1"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>');
+    opacity: 0.3;
+}
+
+.banner-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    position: relative;
+    z-index: 1;
+}
+
+.addview-logo-small {
+    height: 32px;
+    width: auto;
+    filter: brightness(0) invert(1);
+}
+
+.banner-text {
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 500;
+    letter-spacing: -0.02em;
+}
+
+.banner-text strong {
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+.banner-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    padding: 0.5rem 1.25rem;
+    border-radius: 50px;
+    color: white;
+    font-weight: 600;
+    font-size: 0.95rem;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.banner-badge i {
+    color: #4ade80;
+}
+
+/* ===================================
+   에드뷰 메인 섹션
+   =================================== */
+.addview-main-section {
+    background: linear-gradient(180deg, #f8f9ff 0%, #ffffff 100%);
+    padding: 5rem 0;
+    position: relative;
+}
+
+.addview-main-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 300px;
+    background: linear-gradient(135deg, rgba(102, 126, 234, 0.05) 0%, rgba(118, 75, 162, 0.05) 100%);
+    pointer-events: none;
+}
+
+/* 섹션 헤더 */
+.section-header-addview {
+    text-align: center;
+    margin-bottom: 4rem;
+    position: relative;
+    z-index: 1;
+}
+
+.addview-logo-main {
+    height: 60px;
+    width: auto;
+    margin-bottom: 1.5rem;
+    animation: fadeInDown 1s ease;
+}
+
+.section-title-addview {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: var(--text-dark);
+    line-height: 1.3;
+}
+
+.section-subtitle-addview {
+    font-size: 1.2rem;
+    color: var(--text-light);
+    line-height: 1.8;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.section-subtitle-addview strong {
+    color: #667eea;
+    font-weight: 700;
+}
+
+/* ===================================
+   투자 실적 섹션
+   =================================== */
+.addview-track-record {
+    background: white;
+    padding: 3rem;
+    border-radius: 24px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+    margin-bottom: 3rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.addview-track-record::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 6px;
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+}
+
+.track-record-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.track-record-header h3 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+}
+
+.track-record-header h3 i {
+    color: #fbbf24;
+    font-size: 2rem;
+}
+
+.track-record-period {
+    color: var(--text-light);
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+/* 투자 카드 그리드 */
+.investment-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.investment-card {
+    background: linear-gradient(135deg, #f8f9ff 0%, #ffffff 100%);
+    padding: 2rem;
+    border-radius: 16px;
+    border: 2px solid #e5e7eb;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.investment-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+    transform: scaleX(0);
+    transition: transform 0.3s ease;
+}
+
+.investment-card:hover::before {
+    transform: scaleX(1);
+}
+
+.investment-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 40px rgba(102, 126, 234, 0.2);
+    border-color: #667eea;
+}
+
+.investment-card.featured {
+    background: linear-gradient(135deg, #667eea10 0%, #764ba210 100%);
+    border: 2px solid #667eea;
+}
+
+.investment-card.success {
+    background: linear-gradient(135deg, #4ade8010 0%, #10b98110 100%);
+    border: 2px solid #10b981;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 1.5rem;
+}
+
+.company-logo-placeholder {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 700;
+    font-size: 0.9rem;
+    text-align: center;
+    line-height: 1.3;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+.investment-card.success .company-logo-placeholder {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+}
+
+.logo-text {
+    padding: 0.5rem;
+}
+
+.card-badge {
+    background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+    color: white;
+    padding: 0.6rem 1.2rem;
+    border-radius: 25px;
+    font-size: 1rem;
+    font-weight: 800;
+    white-space: nowrap;
+    box-shadow: 0 4px 12px rgba(251, 191, 36, 0.5);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    animation: pulse-badge 2s ease-in-out infinite;
+}
+
+@keyframes pulse-badge {
+    0%, 100% {
+        transform: scale(1);
+        box-shadow: 0 4px 12px rgba(251, 191, 36, 0.5);
+    }
+    50% {
+        transform: scale(1.05);
+        box-shadow: 0 6px 16px rgba(251, 191, 36, 0.7);
+    }
+}
+
+.card-badge.success {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.5);
+    animation: pulse-badge-success 2s ease-in-out infinite;
+}
+
+@keyframes pulse-badge-success {
+    0%, 100% {
+        transform: scale(1);
+        box-shadow: 0 4px 12px rgba(16, 185, 129, 0.5);
+    }
+    50% {
+        transform: scale(1.05);
+        box-shadow: 0 6px 16px rgba(16, 185, 129, 0.7);
+    }
+}
+
+.company-name {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 1rem;
+}
+
+.investment-amount {
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: #667eea;
+    margin-bottom: 0.75rem;
+}
+
+.investment-card.success .investment-amount {
+    color: #10b981;
+}
+
+.investment-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: #e5e7eb;
+    color: var(--text-dark);
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+}
+
+.investment-status.completed {
+    background: #dbeafe;
+    color: #1e40af;
+}
+
+.exit-info {
+    color: var(--text-light);
+    font-size: 0.95rem;
+    margin-bottom: 1rem;
+}
+
+.news-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #667eea;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+.news-link:hover {
+    color: #764ba2;
+    gap: 0.75rem;
+}
+
+.news-link i {
+    transition: transform 0.3s ease;
+}
+
+.news-link:hover i {
+    transform: translateX(3px);
+}
+
+/* 총 투자 실적 요약 */
+.total-investment-summary {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    padding: 2rem;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 16px;
+    position: relative;
+    overflow: hidden;
+}
+
+.total-investment-summary::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+    animation: pulse 3s ease infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); opacity: 0.5; }
+    50% { transform: scale(1.1); opacity: 0.3; }
+}
+
+.summary-box {
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+.summary-label {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 0.95rem;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+}
+
+.summary-value {
+    color: white;
+    font-size: 2rem;
+    font-weight: 800;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* ===================================
+   파트너 네트워크 섹션
+   =================================== */
+.addview-partners-section {
+    margin-bottom: 3rem;
+}
+
+.partners-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    text-align: center;
+    margin-bottom: 0.75rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+}
+
+.partners-title i {
+    color: #667eea;
+    font-size: 2rem;
+}
+
+.partners-subtitle {
+    text-align: center;
+    color: var(--text-light);
+    font-size: 1.1rem;
+    margin-bottom: 2.5rem;
+}
+
+.partners-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+}
+
+.partner-card {
+    background: white;
+    padding: 2rem 1.5rem;
+    border-radius: 12px;
+    text-align: center;
+    border: 2px solid #e5e7eb;
+    transition: all 0.3s ease;
+}
+
+.partner-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(102, 126, 234, 0.15);
+    border-color: #667eea;
+}
+
+.partner-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.partner-name {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 0.5rem;
+}
+
+.partner-role {
+    color: var(--text-light);
+    font-size: 0.9rem;
+}
+
+/* ===================================
+   세미나 실적 섹션
+   =================================== */
+.addview-seminars-section {
+    background: linear-gradient(135deg, #f8f9ff 0%, #ffffff 100%);
+    padding: 3rem;
+    border-radius: 16px;
+    margin-bottom: 3rem;
+}
+
+.seminars-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    text-align: center;
+    margin-bottom: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+}
+
+.seminars-title i {
+    color: #667eea;
+    font-size: 2rem;
+}
+
+.seminars-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.seminar-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1.5rem;
+    background: white;
+    padding: 1.5rem;
+    border-radius: 12px;
+    border-left: 4px solid #667eea;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+.seminar-item:hover {
+    transform: translateX(8px);
+    box-shadow: 0 4px 16px rgba(102, 126, 234, 0.15);
+}
+
+.seminar-icon {
+    font-size: 2rem;
+    flex-shrink: 0;
+}
+
+.seminar-content {
+    flex: 1;
+}
+
+.seminar-name {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 0.5rem;
+}
+
+.seminar-detail {
+    color: var(--text-light);
+    font-size: 0.95rem;
+}
+
+/* ===================================
+   헬리오스 선택 이유 섹션
+   =================================== */
+.why-helios-section {
+    margin-bottom: 3rem;
+}
+
+.why-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    text-align: center;
+    margin-bottom: 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+}
+
+.why-title i {
+    color: #fbbf24;
+    font-size: 2.2rem;
+}
+
+.why-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.why-card {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 16px;
+    border: 2px solid #e5e7eb;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.why-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 6px;
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+}
+
+.why-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 40px rgba(102, 126, 234, 0.2);
+    border-color: #667eea;
+}
+
+.why-number {
+    display: inline-block;
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 800;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+.why-card h4 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 1rem;
+}
+
+.why-card p {
+    color: var(--text-light);
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+.why-stat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1.5rem;
+    background: linear-gradient(135deg, #f8f9ff 0%, #ffffff 100%);
+    border-radius: 12px;
+}
+
+.stat-value {
+    font-size: 2.5rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 0.5rem;
+}
+
+.stat-label {
+    color: var(--text-light);
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+/* 헬리오스 선택 이유 - 상세 콘텐츠 */
+.why-intro {
+    text-align: center;
+    font-size: 1.15rem;
+    color: var(--text-light);
+    max-width: 900px;
+    margin: 0 auto 3rem;
+    line-height: 1.8;
+}
+
+.why-intro strong {
+    color: #667eea;
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+.why-content {
+    margin: 1.5rem 0;
+}
+
+.why-content h5 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin: 1.5rem 0 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.why-list {
+    list-style: none;
+    padding-left: 0;
+    margin: 0 0 1rem 0;
+}
+
+.why-list li {
+    padding: 0.5rem 0 0.5rem 1.5rem;
+    position: relative;
+    color: var(--text-dark);
+    font-size: 0.98rem;
+    line-height: 1.6;
+}
+
+.why-list li::before {
+    content: '▸';
+    position: absolute;
+    left: 0;
+    color: #667eea;
+    font-weight: bold;
+}
+
+.why-list li strong {
+    color: #667eea;
+    font-weight: 700;
+}
+
+.why-highlight {
+    background: linear-gradient(135deg, #f8f9ff 0%, #ede7f6 100%);
+    padding: 1.25rem;
+    border-radius: 12px;
+    border-left: 4px solid #667eea;
+    margin-top: 1.5rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.why-highlight i {
+    color: #667eea;
+    font-size: 1.5rem;
+    flex-shrink: 0;
+    margin-top: 0.2rem;
+}
+
+.why-highlight strong {
+    color: var(--text-dark);
+    font-size: 1rem;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.highlight-text {
+    color: #667eea;
+    font-style: italic;
+    font-weight: 600;
+    font-size: 1.05rem;
+}
+
+.why-card h4 {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.why-card h4 i {
+    color: #667eea;
+}
+
+/* 에드뷰 최종 결론 */
+.why-conclusion {
+    margin-top: 4rem;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 3rem;
+    border-radius: 24px;
+    box-shadow: 0 8px 32px rgba(102, 126, 234, 0.3);
+}
+
+.conclusion-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.conclusion-content h4 {
+    color: white;
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.conclusion-content h4 i {
+    font-size: 1.5rem;
+    opacity: 0.8;
+}
+
+.conclusion-content blockquote {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    padding: 2rem;
+    border-radius: 16px;
+    border-left: 4px solid rgba(255, 255, 255, 0.5);
+    color: white;
+    font-size: 1.1rem;
+    line-height: 1.9;
+    margin: 0 0 1.5rem 0;
+    font-style: italic;
+}
+
+.conclusion-content blockquote strong {
+    color: #fbbf24;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.conclusion-signature {
+    text-align: right;
+    color: white;
+    padding-right: 1rem;
+}
+
+.conclusion-signature strong {
+    display: block;
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+}
+
+.conclusion-signature span {
+    font-size: 0.95rem;
+    opacity: 0.9;
+}
+
+/* ===================================
+   파트너십 발표 섹션
+   =================================== */
+.partnership-announcement {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 4rem 3rem;
+    border-radius: 24px;
+    margin-bottom: 3rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.partnership-announcement::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+    animation: rotate 20s linear infinite;
+}
+
+@keyframes rotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+.announcement-content {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+}
+
+.announcement-logos {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+    margin-bottom: 3rem;
+    flex-wrap: wrap;
+    padding: 3rem 2rem;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    border: 3px solid rgba(255, 255, 255, 1);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+.partnership-logo {
+    height: 100px;
+    width: auto;
+    filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.15));
+    transition: all 0.3s ease;
+    object-fit: contain;
+}
+
+.partnership-logo:hover {
+    transform: scale(1.1) translateY(-5px);
+    filter: drop-shadow(0 8px 20px rgba(0, 0, 0, 0.25));
+}
+
+.partnership-symbol {
+    font-size: 5rem;
+    font-weight: 900;
+    color: #667eea;
+    opacity: 1;
+    text-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    animation: rotate-symbol 3s ease-in-out infinite;
+}
+
+@keyframes rotate-symbol {
+    0%, 100% {
+        transform: rotate(0deg);
+    }
+    50% {
+        transform: rotate(180deg);
+    }
+}
+
+.announcement-title {
+    font-size: 2rem;
+    font-weight: 800;
+    color: white;
+    margin-bottom: 2rem;
+    line-height: 1.4;
+}
+
+.announcement-details {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+}
+
+.detail-item {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    padding: 1rem 1.5rem;
+    border-radius: 12px;
+    color: white;
+    font-size: 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.detail-item strong {
+    font-weight: 700;
+}
+
+.announcement-quote {
+    color: white;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    font-style: italic;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2rem;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.announcement-quote i {
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 1.5rem;
+}
+
+/* ===================================
+   CTA 섹션
+   =================================== */
+.addview-cta-section {
+    text-align: center;
+    background: linear-gradient(135deg, #f8f9ff 0%, #ffffff 100%);
+    padding: 4rem 3rem;
+    border-radius: 24px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+}
+
+.cta-title {
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--text-dark);
+    margin-bottom: 2.5rem;
+    line-height: 1.4;
+}
+
+.cta-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+}
+
+.cta-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 1.25rem 2.5rem;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.cta-btn.primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+.cta-btn.primary:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(102, 126, 234, 0.4);
+}
+
+.cta-btn.secondary {
+    background: white;
+    color: #667eea;
+    border: 2px solid #667eea;
+}
+
+.cta-btn.secondary:hover {
+    background: #667eea;
+    color: white;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(102, 126, 234, 0.3);
+}
+
+.cta-note {
+    color: var(--text-light);
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.cta-note i {
+    color: #10b981;
+}
+
+/* ===================================
+   구분선
+   =================================== */
+.section-divider {
+    height: 2px;
+    background: linear-gradient(90deg, transparent 0%, #e5e7eb 50%, transparent 100%);
+    margin: 3rem 0;
+    position: relative;
+}
+
+.section-divider::before {
+    content: '⬇';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    color: #667eea;
+    font-size: 1.5rem;
+    padding: 0.5rem 1rem;
+    border-radius: 50%;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* ===================================
+   반응형 디자인
+   =================================== */
+
+/* 태블릿 */
+@media (max-width: 1024px) {
+    .section-title-addview {
+        font-size: 2rem;
+    }
+    
+    .section-subtitle-addview {
+        font-size: 1.1rem;
+    }
+    
+    .investment-grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+    
+    .partners-grid {
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    }
+    
+    .why-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .announcement-title {
+        font-size: 1.75rem;
+    }
+    
+    .cta-title {
+        font-size: 1.75rem;
+    }
+}
+
+/* 모바일 */
+@media (max-width: 768px) {
+    .addview-organizer-banner {
+        padding: 1rem 0;
+    }
+    
+    .banner-content {
+        gap: 1rem;
+    }
+    
+    .addview-logo-small {
+        height: 24px;
+    }
+    
+    .banner-text {
+        font-size: 0.95rem;
+        text-align: center;
+        width: 100%;
+    }
+    
+    .banner-badge {
+        font-size: 0.85rem;
+        padding: 0.4rem 1rem;
+    }
+    
+    .addview-main-section {
+        padding: 3rem 0;
+    }
+    
+    .section-header-addview {
+        margin-bottom: 2.5rem;
+    }
+    
+    .addview-logo-main {
+        height: 40px;
+    }
+    
+    .section-title-addview {
+        font-size: 1.75rem;
+    }
+    
+    .section-subtitle-addview {
+        font-size: 1rem;
+    }
+    
+    .addview-track-record {
+        padding: 2rem 1.5rem;
+    }
+    
+    .track-record-header h3 {
+        font-size: 1.4rem;
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .investment-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .total-investment-summary {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 1.5rem;
+    }
+    
+    .summary-value {
+        font-size: 1.5rem;
+    }
+    
+    .partners-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+    }
+    
+    .partner-card {
+        padding: 1.5rem 1rem;
+    }
+    
+    .addview-seminars-section {
+        padding: 2rem 1.5rem;
+    }
+    
+    .seminar-item {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+    }
+    
+    .why-title {
+        font-size: 1.5rem;
+        flex-direction: column;
+    }
+    
+    .why-intro {
+        font-size: 1rem;
+        padding: 0 1rem;
+    }
+    
+    .why-intro strong {
+        font-size: 1.05rem;
+    }
+    
+    .why-card {
+        padding: 2rem 1.5rem;
+    }
+    
+    .why-content h5 {
+        font-size: 1.05rem;
+    }
+    
+    .why-list li {
+        font-size: 0.9rem;
+        padding-left: 1.25rem;
+    }
+    
+    .why-highlight {
+        flex-direction: column;
+        text-align: center;
+        padding: 1rem;
+    }
+    
+    .why-highlight i {
+        font-size: 2rem;
+    }
+    
+    .highlight-text {
+        font-size: 0.95rem;
+    }
+    
+    .why-conclusion {
+        padding: 2rem 1.5rem;
+        margin-top: 3rem;
+    }
+    
+    .conclusion-content h4 {
+        font-size: 1.4rem;
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .conclusion-content blockquote {
+        font-size: 1rem;
+        padding: 1.5rem;
+    }
+    
+    .conclusion-signature {
+        text-align: center;
+        padding: 0;
+    }
+    
+    .conclusion-signature strong {
+        font-size: 1.05rem;
+    }
+    
+    .partnership-announcement {
+        padding: 3rem 1.5rem;
+    }
+    
+    .announcement-logos {
+        gap: 1rem;
+    }
+    
+    .partnership-logo {
+        height: 40px;
+    }
+    
+    .partnership-symbol {
+        font-size: 2rem;
+    }
+    
+    .announcement-title {
+        font-size: 1.5rem;
+    }
+    
+    .announcement-details {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .announcement-quote {
+        font-size: 1rem;
+        padding: 1.5rem;
+    }
+    
+    .addview-cta-section {
+        padding: 3rem 1.5rem;
+    }
+    
+    .cta-title {
+        font-size: 1.5rem;
+    }
+    
+    .cta-buttons {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .cta-btn {
+        width: 100%;
+        justify-content: center;
+        padding: 1rem 2rem;
+        font-size: 1rem;
+    }
+}
+
+/* 작은 모바일 */
+@media (max-width: 480px) {
+    .banner-text strong {
+        font-size: 1rem;
+    }
+    
+    .section-title-addview {
+        font-size: 1.5rem;
+    }
+    
+    .company-logo-placeholder {
+        width: 60px;
+        height: 60px;
+        font-size: 0.75rem;
+    }
+    
+    .investment-amount {
+        font-size: 1.3rem;
+    }
+    
+    .partners-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .total-investment-summary {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* 애니메이션 */
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 스크롤 애니메이션 적용 */
+.addview-track-record,
+.addview-partners-section,
+.addview-seminars-section,
+.why-helios-section,
+.partnership-announcement,
+.addview-cta-section {
+    animation: fadeInUp 0.8s ease;
+}
